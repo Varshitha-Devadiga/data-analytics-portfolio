@@ -1,6 +1,18 @@
-# Data Analytics & Tableau Portfolio
+# Data Analytics Portfolio
 
-Welcome to my Data Analytics portfolio. This repository contains my projects and practical work using Tableau, Python, SQL and Excel.
+Welcome to my Data Analytics portfolio. This repository contains my projects and practical work using Excel, Tableau, Python and SQL.
+
+## 📗 Excel Projects
+
+### Vrinda Store Sales Dashboard
+
+An interactive Excel dashboard analysing Vrinda Store's 2022 sales, built by following a YouTube tutorial.
+
+- Data cleaning and processing
+- Pivot tables, pivot charts and slicers
+- Sales, customer, state and channel analysis
+
+🔗 [View Excel Project](Excel-Projects/vrinda-store-excel-dashboard)
 
 ## 📊 Tableau Projects
 
@@ -21,7 +33,6 @@ An interactive Tableau analysis of Global Superstore data focusing on sales, pro
 - Monthly Sales compared with Overall Average Sales
 - Regional Profit and Loss Analysis using Reference Lines
 - Sub-Category Sales with 7-Month Moving Average
-- Reference Lines per Table and per Pane
 
 ### 🛠️ Tools & Techniques
 
