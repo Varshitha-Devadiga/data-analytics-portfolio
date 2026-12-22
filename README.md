@@ -24,7 +24,7 @@ An interactive Power BI dashboard analysing Madhav Store's online sales across I
 - DAX calculations, slicers and interactive visuals
 - Sales, profit, category and payment mode analysis
 
-🔗 [View Power BI Project](Power-BI-Projects/madhav-ecommerce-sales-dashboard)
+🔗 🔗 [View Power BI Project](Power-BI-Projects/Madhav%20Store%20Ecommerce%20Data)
 
 ## 📊 Tableau Projects
 
