@@ -1,6 +1,6 @@
 # Data Analytics Portfolio
 
-Welcome to my Data Analytics portfolio. This repository contains my projects and practical work using Excel, Tableau, Python and SQL.
+Welcome to my Data Analytics portfolio. This repository contains my projects and practical work using Excel, Power BI, Tableau, Python and SQL.
 
 ## 📗 Excel Projects
 
@@ -13,6 +13,18 @@ An interactive Excel dashboard analysing Vrinda Store's 2022 sales, built by fol
 - Sales, customer, state and channel analysis
 
 🔗 [View Excel Project](Excel-Projects/vrinda-store-excel-dashboard)
+
+## 📈 Power BI Projects
+
+### Madhav Ecommerce Sales Dashboard
+
+An interactive Power BI dashboard analysing Madhav Store's online sales across India, built by following a YouTube tutorial.
+
+- Data import, transformation and modelling
+- DAX calculations, slicers and interactive visuals
+- Sales, profit, category and payment mode analysis
+
+🔗 [View Power BI Project](Power-BI-Projects/madhav-ecommerce-sales-dashboard)
 
 ## 📊 Tableau Projects
 
@@ -34,18 +46,13 @@ An interactive Tableau analysis of Global Superstore data focusing on sales, pro
 - Regional Profit and Loss Analysis using Reference Lines
 - Sub-Category Sales with 7-Month Moving Average
 
-### 🛠️ Tools & Techniques
+#### Tools & Techniques
 
-- Tableau
-- Data Visualization
-- Reference Lines
-- Moving Averages
-- Dual Axis
-- Table Calculations
-- Filters
-- Subsets
-- Sales & Profit Analysis
+- Tableau and data visualization
+- Reference lines, moving averages and dual axis
+- Table calculations, filters and subsets
+- Sales and profit analysis
 
-### 🔗 Interactive Dashboard
+#### Interactive Dashboard
 
-[View Interactive Tableau Dashboard](https://public.tableau.com/views/GlobalSuperstoreSalesProfitAnalysis_17880849953920/Sheet13?:language=en-US&publish=yes&:display_count=n&:origin=viz_share_link)
+🔗 [View Interactive Tableau Dashboard](https://public.tableau.com/views/GlobalSuperstoreSalesProfitAnalysis_17880849953920/Sheet13?:language=en-US&publish=yes&:display_count=n&:origin=viz_share_link)
